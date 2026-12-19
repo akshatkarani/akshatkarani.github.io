@@ -5,14 +5,22 @@ JavaScript, built and deployed by GitHub Pages from the `master` branch.
 
 ## Layout
 
-| Path                    | What it is                                         |
-| ----------------------- | -------------------------------------------------- |
-| `index.html`            | Home page: intro, journey scrubber, experience, skills, list of posts |
-| `_posts/`               | Blog posts (Markdown)                              |
-| `_layouts/`, `_includes/` | Page templates                                   |
-| `assets/css/main.css`   | All styles (light + dark via `prefers-color-scheme`) |
-| `_data/profile.json`, `_includes/journey.html`, `_includes/gsoc-series.html` | Generated from `~/personal/resume/content/` by `python3 update.py` there (name, title, links, roles, skills, the Journey, the GSoC blurb); don't edit by hand |
-| `_config.yml`           | Site metadata (tagline and description also written by `update.py`) |
+The words on the home page aren't edited here: they live in `~/personal/resume/content/` (shared.md and
+website.md), and `python3 update.py` in that repo writes them into the `generated/` folders below.
+
+```
+index.html          the home page: intro, Journey, Experience, Skills, Writing
+_posts/             blog posts (Markdown)
+_layouts/           page templates
+_includes/          shared page parts (head, header, footer, icons)
+_includes/generated/  the Journey and the GSoC blurb, written by update.py; don't edit
+_data/generated/    profile.json (name, title, links, roles, skills), written by update.py; don't edit
+_data/authors.yml   post author details for jekyll-seo-tag
+assets/             CSS (light + dark via prefers-color-scheme) and images
+redirects/          old URLs (/about/, /archive/) that forward to the home page
+_config.yml         site settings; the tagline and description lines are written by update.py
+404.html, favicon.ico, sw.js   must stay at the top level; sw.js clears an old service worker and can go after Feb 2027
+```
 
 ## Writing a post
 
