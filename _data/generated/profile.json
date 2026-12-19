@@ -50,7 +50,8 @@
         "OpenAI",
         "Azure OpenAI",
         "Gemini",
-        "Claude"
+        "Claude",
+        "Claude Code"
       ]
     },
     {
@@ -100,8 +101,7 @@
         "Helm",
         "Terraform",
         "AWS",
-        "GitHub Actions",
-        "Claude Code"
+        "GitHub Actions"
       ]
     }
   ]
