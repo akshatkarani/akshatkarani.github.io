@@ -10,7 +10,8 @@
   "x": "akshatkarani",
   "website": "https://akshatkarani.github.io",
   "focus": [
-    "agent harnesses",
+    "AI agents",
+    "RAG",
     "evals",
     "LLM infrastructure"
   ],
