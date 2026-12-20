@@ -9,15 +9,14 @@
           <span class="meta">2025&ndash;now &middot; Senior Applied AI Engineer</span>
         </div>
         <div class="entry-body"><div class="entry-inner">
-          <p class="cap-tag">Turning the answer pipeline into the agent platform.</p>
+          <p class="cap-tag">The answer pipeline became the agent platform.</p>
           <ul class="cap-list">
-          <li><strong>Agent harness:</strong> config-driven agents, a shared tool registry, skills, tool-call budgets, citations, tracing</li>
+          <li><strong>Agent harness:</strong> each agent is a config over a shared tool registry, with on-demand skills and tool-call budgets</li>
           <li><strong>LLM layer:</strong> OpenAI, Azure OpenAI, Gemini and Claude behind one interface, with fallback, retries and cost tracking</li>
-          <li><strong>Evals &amp; guardrails:</strong> LLM graders, regression tests, input guards tested nightly, read-only SQL for text-to-SQL agents</li>
-          <li><strong>Coding agents for the team:</strong> Claude Code skills for deploys, alert triage and agent-session debugging</li>
-          <li><strong>Text-to-SQL:</strong> live for a customer 8 weeks after kick-off, cutting their manual reporting by over 70%</li>
-          <li><strong>One loop</strong> runs multi-step research chat (typically under a minute) and 10&ndash;20-minute due-diligence reports</li>
-          <li><strong>Agentic search (Jan 2025):</strong> first multi-step search with planning and parallel tool calls</li>
+          <li><strong>Evals &amp; guardrails:</strong> pre-release regression gates for agents, and layered guards on the SQL they write</li>
+          <li><strong>Coding agents for the team:</strong> a headless Claude Code agent for daily alert triage, and skills for deploys and debugging</li>
+          <li><strong>Text-to-SQL:</strong> live for a customer 8 weeks after kick-off; it cut their manual reporting by over 70%</li>
+          <li><strong>One loop</strong> for research chat that answers in under a minute and due-diligence reports that run 10 to 20 minutes</li>
         </ul>
         </div></div>
       </div>
@@ -26,15 +25,15 @@
       <a class="yr" href="#p2024">2024</a>
       <div class="entry-card">
         <div class="entry-head">
-          <div class="entry-title"><h3><a href="#p2024">Answers</a></h3><span class="sub">AskNeedl, retrieval to generation</span></div>
-          <span class="meta">2024 &middot; Senior Applied AI Engineer from Aug</span>
+          <div class="entry-title"><h3><a href="#p2024">Relevance</a></h3><span class="sub">rerankers for the answer engine</span></div>
+          <span class="meta">2024 &middot; ML Engineer, then Senior from Aug</span>
         </div>
         <div class="entry-body"><div class="entry-inner">
-          <p class="cap-tag">Primary engineer on AskNeedl, the answer engine, deployed to 27,000 users at a Big Four firm.</p>
+          <p class="cap-tag">Fine-tuned the rerankers that decide which passages reach the LLM.</p>
           <ul class="cap-list">
-          <li>Rebuilt the pipeline on Haystack</li>
-          <li>Fine-tuned cross-encoder rerankers as the context filter</li>
-          <li>Gated every model and prompt change on benchmarks</li>
+          <li>Fine-tuned BGE cross-encoder rerankers on production queries labelled by GPT-3.5</li>
+          <li>Served them on TorchServe GPUs as the answer engine's context filter</li>
+          <li>Added time-decay reranking so recent documents rank higher</li>
         </ul>
         </div></div>
       </div>
@@ -43,15 +42,14 @@
       <a class="yr" href="#p2023">2023</a>
       <div class="entry-card">
         <div class="entry-head">
-          <div class="entry-title"><h3><a href="#p2023">Document AI</a></h3><span class="sub">query understanding, summaries</span></div>
+          <div class="entry-title"><h3><a href="#p2023">Query understanding</a></h3><span class="sub">LLMs in search</span></div>
           <span class="meta">2023 &middot; ML Engineer</span>
         </div>
         <div class="entry-body"><div class="entry-inner">
-          <p class="cap-tag">Teaching the system to read.</p>
+          <p class="cap-tag">First LLM work: understanding what a search query asks for.</p>
           <ul class="cap-list">
           <li><strong>Query understanding:</strong> an LLM extracts the companies, sources and dates a question is about</li>
-          <li><strong>Earnings-call summaries</strong> with sentence-level references mapped to PDF regions</li>
-          <li><strong>Table extraction,</strong> the job service behind it, and near-duplicate detection for news</li>
+          <li><strong>Near-duplicate detection</strong> for news and RSS with MinHash</li>
         </ul>
         </div></div>
       </div>
@@ -64,7 +62,7 @@
           <span class="meta">2022 &middot; ML Engineer</span>
         </div>
         <div class="entry-body"><div class="entry-inner">
-          <p class="cap-tag">Owning the search layer over filings and earnings calls.</p>
+          <p class="cap-tag">Owned the search layer, and stayed its main contributor through 2024.</p>
           <ul class="cap-list">
           <li>Moved the search API from Node.js to Python</li>
           <li>Added proximity search, synonym and ticker expansion, spell correction, multi-index querying</li>
@@ -81,10 +79,10 @@
           <span class="meta">2021 &middot; Data Engineer</span>
         </div>
         <div class="entry-body"><div class="entry-inner">
-          <p class="cap-tag">Getting the documents in.</p>
+          <p class="cap-tag">Started on the connectors that bring the documents in.</p>
           <ul class="cap-list">
           <li>Built the Microsoft Teams integration, a public-source crawler and the RSS pipeline</li>
-          <li>Hardened the Gmail, Google Drive, Outlook and Telegram connectors: resumable state, throttling, backoff</li>
+          <li>Hardened the Gmail, Google Drive, Outlook and Telegram connectors with Retry-After backoff and incremental sync checkpoints</li>
         </ul>
         </div></div>
       </div>

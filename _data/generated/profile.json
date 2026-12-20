@@ -11,12 +11,12 @@
   "website": "https://akshatkarani.github.io",
   "focus": [
     "AI agents",
-    "RAG",
     "evals",
-    "LLM infrastructure"
+    "LLM infrastructure",
+    "search"
   ],
-  "pitch_text": "I build and own the agent platform and the LLM layer behind AskNeedl, Needl's answer engine for financial and enterprise data.",
-  "pitch_html": "I build and own <span class=\"grad\">the agent platform and the LLM layer</span> behind AskNeedl, Needl's answer engine for financial and enterprise data.",
+  "pitch_text": "I build and own the agent platform and the LLM layer at Needl.ai, which runs AI agents over financial and enterprise data.",
+  "pitch_html": "I build and own <span class=\"grad\">the agent platform and the LLM layer</span> at Needl.ai, which runs AI agents over financial and enterprise data.",
   "roles": [
     {
       "title": "Data Engineer",
@@ -46,12 +46,7 @@
         "tool calling",
         "MCP",
         "context engineering",
-        "structured outputs",
-        "OpenAI",
-        "Azure OpenAI",
-        "Gemini",
-        "Claude",
-        "Claude Code"
+        "structured outputs"
       ]
     },
     {
@@ -62,8 +57,7 @@
         "regression gates",
         "benchmarking",
         "Langfuse",
-        "OpenTelemetry",
-        "Prometheus"
+        "OpenTelemetry"
       ]
     },
     {
@@ -71,7 +65,6 @@
       "items": [
         "prompt-injection guards",
         "text-to-SQL safety",
-        "sandboxed code execution",
         "provider fallback",
         "cost tracking"
       ]
@@ -81,9 +74,7 @@
       "items": [
         "Elasticsearch",
         "cross-encoder reranking",
-        "citation grounding",
         "query understanding",
-        "PyTorch",
         "sentence-transformers"
       ]
     },
@@ -94,7 +85,6 @@
         "FastAPI",
         "asyncio",
         "PostgreSQL",
-        "Snowflake",
         "DuckDB",
         "Docker",
         "Kubernetes",
