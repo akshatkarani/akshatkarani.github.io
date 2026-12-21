@@ -72,6 +72,7 @@
     {
       "group": "Retrieval & ML",
       "items": [
+        "RAG",
         "Elasticsearch",
         "cross-encoder reranking",
         "query understanding",
